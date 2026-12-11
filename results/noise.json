@@ -1,0 +1,650 @@
+[
+ {
+  "dataset": "NSL-KDD",
+  "seed": 0,
+  "shots": 16,
+  "p": 0.0,
+  "fqk_noguard": 0.92675075,
+  "fqk_guard": 0.836563,
+  "guard_gamma": 0.2,
+  "qcad": 0.9529085
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 0,
+  "shots": 64,
+  "p": 0.0,
+  "fqk_noguard": 0.9402142499999999,
+  "fqk_guard": 0.94176525,
+  "guard_gamma": 0.5,
+  "qcad": 0.9671500000000001
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 0,
+  "shots": 256,
+  "p": 0.0,
+  "fqk_noguard": 0.9419087500000001,
+  "fqk_guard": 0.9356440000000001,
+  "guard_gamma": 0.7,
+  "qcad": 0.971636625
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 0,
+  "shots": 1024,
+  "p": 0.0,
+  "fqk_noguard": 0.9447190000000002,
+  "fqk_guard": 0.91420325,
+  "guard_gamma": 1.4,
+  "qcad": 0.9728405000000001
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 0,
+  "shots": 4096,
+  "p": 0.0,
+  "fqk_noguard": 0.94535325,
+  "fqk_guard": 0.94535325,
+  "guard_gamma": 2.0,
+  "qcad": 0.972343
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 0,
+  "shots": 0,
+  "p": 0.0,
+  "fqk_noguard": 0.94544575,
+  "fqk_guard": 0.94544575,
+  "guard_gamma": 2.0,
+  "qcad": 0.9738756249999999
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 0,
+  "shots": 1024,
+  "p": 0.0,
+  "fqk_guard": 0.91420325,
+  "qcad": 0.9728405000000001
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 0,
+  "shots": 1024,
+  "p": 0.002,
+  "fqk_guard": 0.92117625,
+  "qcad": 0.9736506250000001
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 0,
+  "shots": 1024,
+  "p": 0.005,
+  "fqk_guard": 0.9182155000000001,
+  "qcad": 0.973642125
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 0,
+  "shots": 1024,
+  "p": 0.01,
+  "fqk_guard": 0.9214385,
+  "qcad": 0.9743612500000002
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 0,
+  "shots": 1024,
+  "p": 0.02,
+  "fqk_guard": 0.9413999999999999,
+  "qcad": 0.97263675
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 0,
+  "shots": 1024,
+  "p": 0.05,
+  "fqk_guard": 0.9465602499999999,
+  "qcad": 0.9632367500000001
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 1,
+  "shots": 16,
+  "p": 0.0,
+  "fqk_noguard": 0.92108225,
+  "fqk_guard": 0.8921925000000002,
+  "guard_gamma": 0.3,
+  "qcad": 0.947535375
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 1,
+  "shots": 64,
+  "p": 0.0,
+  "fqk_noguard": 0.9210705,
+  "fqk_guard": 0.94015325,
+  "guard_gamma": 0.5,
+  "qcad": 0.95753725
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 1,
+  "shots": 256,
+  "p": 0.0,
+  "fqk_noguard": 0.92614275,
+  "fqk_guard": 0.9208812500000001,
+  "guard_gamma": 1.0,
+  "qcad": 0.9660175000000001
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 1,
+  "shots": 1024,
+  "p": 0.0,
+  "fqk_noguard": 0.929463,
+  "fqk_guard": 0.9307989999999999,
+  "guard_gamma": 1.0,
+  "qcad": 0.9664677500000001
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 1,
+  "shots": 4096,
+  "p": 0.0,
+  "fqk_noguard": 0.9293272499999999,
+  "fqk_guard": 0.9293272499999999,
+  "guard_gamma": 2.0,
+  "qcad": 0.9732354999999999
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 1,
+  "shots": 0,
+  "p": 0.0,
+  "fqk_noguard": 0.928248875,
+  "fqk_guard": 0.928248875,
+  "guard_gamma": 2.0,
+  "qcad": 0.97533475
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 1,
+  "shots": 1024,
+  "p": 0.0,
+  "fqk_guard": 0.9307989999999999,
+  "qcad": 0.9664677500000001
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 1,
+  "shots": 1024,
+  "p": 0.002,
+  "fqk_guard": 0.92622925,
+  "qcad": 0.9635202500000001
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 1,
+  "shots": 1024,
+  "p": 0.005,
+  "fqk_guard": 0.92820375,
+  "qcad": 0.9657808750000001
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 1,
+  "shots": 1024,
+  "p": 0.01,
+  "fqk_guard": 0.9283070000000001,
+  "qcad": 0.966616625
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 1,
+  "shots": 1024,
+  "p": 0.02,
+  "fqk_guard": 0.93715075,
+  "qcad": 0.964627
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 1,
+  "shots": 1024,
+  "p": 0.05,
+  "fqk_guard": 0.950189,
+  "qcad": 0.9567589999999999
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 2,
+  "shots": 16,
+  "p": 0.0,
+  "fqk_noguard": 0.9137222499999998,
+  "fqk_guard": 0.7931402500000001,
+  "guard_gamma": 0.2,
+  "qcad": 0.9455314999999999
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 2,
+  "shots": 64,
+  "p": 0.0,
+  "fqk_noguard": 0.9261967499999999,
+  "fqk_guard": 0.9169915000000001,
+  "guard_gamma": 0.5,
+  "qcad": 0.95796925
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 2,
+  "shots": 256,
+  "p": 0.0,
+  "fqk_noguard": 0.9315427500000001,
+  "fqk_guard": 0.9521457500000001,
+  "guard_gamma": 0.7,
+  "qcad": 0.97285325
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 2,
+  "shots": 1024,
+  "p": 0.0,
+  "fqk_noguard": 0.9323605,
+  "fqk_guard": 0.93238575,
+  "guard_gamma": 1.4,
+  "qcad": 0.9703784999999999
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 2,
+  "shots": 4096,
+  "p": 0.0,
+  "fqk_noguard": 0.93212925,
+  "fqk_guard": 0.93212925,
+  "guard_gamma": 2.0,
+  "qcad": 0.97534225
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 2,
+  "shots": 0,
+  "p": 0.0,
+  "fqk_noguard": 0.932003375,
+  "fqk_guard": 0.932003375,
+  "guard_gamma": 2.0,
+  "qcad": 0.9731155
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 2,
+  "shots": 1024,
+  "p": 0.0,
+  "fqk_guard": 0.93238575,
+  "qcad": 0.9703784999999999
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 2,
+  "shots": 1024,
+  "p": 0.002,
+  "fqk_guard": 0.9353990000000001,
+  "qcad": 0.9711912500000001
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 2,
+  "shots": 1024,
+  "p": 0.005,
+  "fqk_guard": 0.9370615,
+  "qcad": 0.9707380000000001
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 2,
+  "shots": 1024,
+  "p": 0.01,
+  "fqk_guard": 0.9409155,
+  "qcad": 0.9713143750000001
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 2,
+  "shots": 1024,
+  "p": 0.02,
+  "fqk_guard": 0.94665975,
+  "qcad": 0.970834
+ },
+ {
+  "dataset": "NSL-KDD",
+  "seed": 2,
+  "shots": 1024,
+  "p": 0.05,
+  "fqk_guard": 0.94341575,
+  "qcad": 0.9495865000000001
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 0,
+  "shots": 16,
+  "p": 0.0,
+  "fqk_noguard": 0.86846875,
+  "fqk_guard": 0.525367375,
+  "guard_gamma": 0.2,
+  "qcad": 0.80487675
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 0,
+  "shots": 64,
+  "p": 0.0,
+  "fqk_noguard": 0.8868450000000001,
+  "fqk_guard": 0.68973975,
+  "guard_gamma": 0.5,
+  "qcad": 0.879785125
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 0,
+  "shots": 256,
+  "p": 0.0,
+  "fqk_noguard": 0.8946142499999999,
+  "fqk_guard": 0.7849615,
+  "guard_gamma": 0.7,
+  "qcad": 0.91114425
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 0,
+  "shots": 1024,
+  "p": 0.0,
+  "fqk_noguard": 0.89419925,
+  "fqk_guard": 0.89419925,
+  "guard_gamma": 1.0,
+  "qcad": 0.8958852500000001
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 0,
+  "shots": 4096,
+  "p": 0.0,
+  "fqk_noguard": 0.8934085000000002,
+  "fqk_guard": 0.8934085000000002,
+  "guard_gamma": 1.0,
+  "qcad": 0.9086162499999999
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 0,
+  "shots": 0,
+  "p": 0.0,
+  "fqk_noguard": 0.894145,
+  "fqk_guard": 0.894145,
+  "guard_gamma": 1.0,
+  "qcad": 0.917735375
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 0,
+  "shots": 1024,
+  "p": 0.0,
+  "fqk_guard": 0.89419925,
+  "qcad": 0.8958852500000001
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 0,
+  "shots": 1024,
+  "p": 0.002,
+  "fqk_guard": 0.8935684999999999,
+  "qcad": 0.8966955
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 0,
+  "shots": 1024,
+  "p": 0.005,
+  "fqk_guard": 0.89323725,
+  "qcad": 0.8930480000000001
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 0,
+  "shots": 1024,
+  "p": 0.01,
+  "fqk_guard": 0.891683,
+  "qcad": 0.91401375
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 0,
+  "shots": 1024,
+  "p": 0.02,
+  "fqk_guard": 0.8860795000000001,
+  "qcad": 0.9110172500000001
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 0,
+  "shots": 1024,
+  "p": 0.05,
+  "fqk_guard": 0.8654250000000001,
+  "qcad": 0.864283375
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 1,
+  "shots": 16,
+  "p": 0.0,
+  "fqk_noguard": 0.832662,
+  "fqk_guard": 0.5178024999999999,
+  "guard_gamma": 0.2,
+  "qcad": 0.7709628749999999
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 1,
+  "shots": 64,
+  "p": 0.0,
+  "fqk_noguard": 0.8553945000000001,
+  "fqk_guard": 0.6272545,
+  "guard_gamma": 0.5,
+  "qcad": 0.85908175
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 1,
+  "shots": 256,
+  "p": 0.0,
+  "fqk_noguard": 0.8566152500000002,
+  "fqk_guard": 0.637794,
+  "guard_gamma": 0.5,
+  "qcad": 0.874910125
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 1,
+  "shots": 1024,
+  "p": 0.0,
+  "fqk_noguard": 0.8585055,
+  "fqk_guard": 0.86321225,
+  "guard_gamma": 1.0,
+  "qcad": 0.87387375
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 1,
+  "shots": 4096,
+  "p": 0.0,
+  "fqk_noguard": 0.858569,
+  "fqk_guard": 0.858569,
+  "guard_gamma": 1.4,
+  "qcad": 0.8772115
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 1,
+  "shots": 0,
+  "p": 0.0,
+  "fqk_noguard": 0.85899,
+  "fqk_guard": 0.85899,
+  "guard_gamma": 1.4,
+  "qcad": 0.8880152500000001
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 1,
+  "shots": 1024,
+  "p": 0.0,
+  "fqk_guard": 0.86321225,
+  "qcad": 0.87387375
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 1,
+  "shots": 1024,
+  "p": 0.002,
+  "fqk_guard": 0.8645674999999999,
+  "qcad": 0.8831245000000001
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 1,
+  "shots": 1024,
+  "p": 0.005,
+  "fqk_guard": 0.86535525,
+  "qcad": 0.88257175
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 1,
+  "shots": 1024,
+  "p": 0.01,
+  "fqk_guard": 0.8639629999999999,
+  "qcad": 0.88347475
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 1,
+  "shots": 1024,
+  "p": 0.02,
+  "fqk_guard": 0.8616610000000001,
+  "qcad": 0.88368425
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 1,
+  "shots": 1024,
+  "p": 0.05,
+  "fqk_guard": 0.8399447500000001,
+  "qcad": 0.807011125
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 2,
+  "shots": 16,
+  "p": 0.0,
+  "fqk_noguard": 0.8416282500000001,
+  "fqk_guard": 0.5372885,
+  "guard_gamma": 0.2,
+  "qcad": 0.7953587500000001
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 2,
+  "shots": 64,
+  "p": 0.0,
+  "fqk_noguard": 0.86283325,
+  "fqk_guard": 0.5476765,
+  "guard_gamma": 0.3,
+  "qcad": 0.8642786250000001
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 2,
+  "shots": 256,
+  "p": 0.0,
+  "fqk_noguard": 0.87312175,
+  "fqk_guard": 0.7015757499999999,
+  "guard_gamma": 0.5,
+  "qcad": 0.8954415
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 2,
+  "shots": 1024,
+  "p": 0.0,
+  "fqk_noguard": 0.8763082499999999,
+  "fqk_guard": 0.8763082499999999,
+  "guard_gamma": 1.0,
+  "qcad": 0.8999507499999999
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 2,
+  "shots": 4096,
+  "p": 0.0,
+  "fqk_noguard": 0.877523,
+  "fqk_guard": 0.877523,
+  "guard_gamma": 1.0,
+  "qcad": 0.8913487499999999
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 2,
+  "shots": 0,
+  "p": 0.0,
+  "fqk_noguard": 0.8770525,
+  "fqk_guard": 0.8770525,
+  "guard_gamma": 1.0,
+  "qcad": 0.9023325
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 2,
+  "shots": 1024,
+  "p": 0.0,
+  "fqk_guard": 0.8763082499999999,
+  "qcad": 0.8999507499999999
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 2,
+  "shots": 1024,
+  "p": 0.002,
+  "fqk_guard": 0.87612175,
+  "qcad": 0.9008702499999999
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 2,
+  "shots": 1024,
+  "p": 0.005,
+  "fqk_guard": 0.87837675,
+  "qcad": 0.9003670000000001
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 2,
+  "shots": 1024,
+  "p": 0.01,
+  "fqk_guard": 0.8745187499999999,
+  "qcad": 0.8979712499999999
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 2,
+  "shots": 1024,
+  "p": 0.02,
+  "fqk_guard": 0.8697954999999999,
+  "qcad": 0.8942694999999999
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "seed": 2,
+  "shots": 1024,
+  "p": 0.05,
+  "fqk_guard": 0.8485405,
+  "qcad": 0.841102625
+ }
+]

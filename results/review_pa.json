@@ -1,0 +1,1778 @@
+{
+ "NSL-KDD": [
+  {
+   "seed": 0,
+   "knn_dist_median": {
+    "Validation normal": 0.0886661007597826,
+    "Real attacks (test)": 2.3315493084435444,
+    "Column permutation (QCAD)": 1.2430291962163622,
+    "Partial permutation (half of features)": 1.0440340680010238,
+    "Uniform in bounding box": 3.3344760000092255,
+    "Gaussian perturbation (sigma = 1)": 2.2825751136764367,
+    "Gaussian perturbation (sigma = 0.3)": 0.7458755011570191
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.992,
+    "Partial permutation (half of features)": 0.994,
+    "Uniform in bounding box": 0.992,
+    "Gaussian perturbation (sigma = 1)": 0.4,
+    "Gaussian perturbation (sigma = 0.3)": 0.712
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.9738756249999999,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 3000.0,
+    "spearman": 0.9201406577553367,
+    "rbf_auroc": 0.9738138749999999,
+    "oracle": 0.978501
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.9721565000000001,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 1000.0,
+    "spearman": 0.8734891689020129,
+    "rbf_auroc": 0.9738138749999999,
+    "oracle": 0.978501
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.9643935,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 100.0,
+    "spearman": 0.8819526313974267,
+    "rbf_auroc": 0.9645157499999999,
+    "oracle": 0.978501
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.97413625,
+    "qcad_gamma": 0.5,
+    "qcad_beta": 10.0,
+    "spearman": 0.9382861316333281,
+    "rbf_auroc": 0.9767418749999999,
+    "oracle": 0.978501
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.9623570000000001,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 3000.0,
+    "spearman": 0.9359847981107073,
+    "rbf_auroc": 0.9629473750000002,
+    "oracle": 0.978501
+   }
+  },
+  {
+   "seed": 1,
+   "knn_dist_median": {
+    "Validation normal": 0.09116428491346923,
+    "Real attacks (test)": 2.4099547983151552,
+    "Column permutation (QCAD)": 1.1682637676428995,
+    "Partial permutation (half of features)": 0.9539854670747636,
+    "Uniform in bounding box": 3.3528181248190125,
+    "Gaussian perturbation (sigma = 1)": 2.2756201451497846,
+    "Gaussian perturbation (sigma = 0.3)": 0.7574441221364088
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.988,
+    "Partial permutation (half of features)": 0.988,
+    "Uniform in bounding box": 0.964,
+    "Gaussian perturbation (sigma = 1)": 0.326,
+    "Gaussian perturbation (sigma = 0.3)": 0.642
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.97533475,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9198611455492189,
+    "rbf_auroc": 0.975385,
+    "oracle": 0.9762331249999999
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.961086375,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 10000.0,
+    "spearman": 0.9169938913058179,
+    "rbf_auroc": 0.961139875,
+    "oracle": 0.9762331249999999
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.9694741250000001,
+    "qcad_gamma": 0.2,
+    "qcad_beta": 10.0,
+    "spearman": 0.859380247912036,
+    "rbf_auroc": 0.9360136250000001,
+    "oracle": 0.9762331249999999
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.936193625,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 100.0,
+    "spearman": 0.9145954962468723,
+    "rbf_auroc": 0.9360136250000001,
+    "oracle": 0.9762331249999999
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.961086375,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 10000.0,
+    "spearman": 0.9590130491944415,
+    "rbf_auroc": 0.961139875,
+    "oracle": 0.9762331249999999
+   }
+  },
+  {
+   "seed": 2,
+   "knn_dist_median": {
+    "Validation normal": 0.09563898175449485,
+    "Real attacks (test)": 2.2052639530752227,
+    "Column permutation (QCAD)": 1.0645394227787555,
+    "Partial permutation (half of features)": 0.8739282816814946,
+    "Uniform in bounding box": 3.2008015045692364,
+    "Gaussian perturbation (sigma = 1)": 2.306909850664475,
+    "Gaussian perturbation (sigma = 0.3)": 0.765104541167239
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.998,
+    "Partial permutation (half of features)": 1.0,
+    "Uniform in bounding box": 1.0,
+    "Gaussian perturbation (sigma = 1)": 0.424,
+    "Gaussian perturbation (sigma = 0.3)": 0.744
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.9731155,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9235825430732458,
+    "rbf_auroc": 0.9731125,
+    "oracle": 0.9733161249999999
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.9714086249999999,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 3000.0,
+    "spearman": 0.9003198618688469,
+    "rbf_auroc": 0.97139475,
+    "oracle": 0.9733161249999999
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.9721038750000001,
+    "qcad_gamma": 0.3,
+    "qcad_beta": 10.0,
+    "spearman": 0.8573483069420204,
+    "rbf_auroc": 0.854056375,
+    "oracle": 0.9733161249999999
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.9728577500000001,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 300.0,
+    "spearman": 0.9279982327629989,
+    "rbf_auroc": 0.9731125,
+    "oracle": 0.9733161249999999
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.9713778750000001,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 100.0,
+    "spearman": 0.9652072574703313,
+    "rbf_auroc": 0.9731125,
+    "oracle": 0.9733161249999999
+   }
+  },
+  {
+   "seed": 3,
+   "knn_dist_median": {
+    "Validation normal": 0.09905735436177349,
+    "Real attacks (test)": 2.4099434808666604,
+    "Column permutation (QCAD)": 1.2167358884429913,
+    "Partial permutation (half of features)": 1.0412900398055442,
+    "Uniform in bounding box": 3.52422703091601,
+    "Gaussian perturbation (sigma = 1)": 2.302994302126934,
+    "Gaussian perturbation (sigma = 0.3)": 0.7317367890815074
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.984,
+    "Partial permutation (half of features)": 0.988,
+    "Uniform in bounding box": 0.602,
+    "Gaussian perturbation (sigma = 1)": 0.332,
+    "Gaussian perturbation (sigma = 0.3)": 0.658
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.97407575,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9232489309784541,
+    "rbf_auroc": 0.9740338749999999,
+    "oracle": 0.9740956250000001
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.9681050000000001,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 3000.0,
+    "spearman": 0.9051551968983161,
+    "rbf_auroc": 0.968382375,
+    "oracle": 0.9740956250000001
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.9697168749999999,
+    "qcad_gamma": 0.3,
+    "qcad_beta": 3.0,
+    "spearman": 0.8277069977632872,
+    "rbf_auroc": 0.9734855000000001,
+    "oracle": 0.9740956250000001
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.973830375,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 300.0,
+    "spearman": 0.9254892060433377,
+    "rbf_auroc": 0.9740338749999999,
+    "oracle": 0.9740956250000001
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.9618761250000001,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 3000.0,
+    "spearman": 0.9239341882542425,
+    "rbf_auroc": 0.963839375,
+    "oracle": 0.9740956250000001
+   }
+  },
+  {
+   "seed": 4,
+   "knn_dist_median": {
+    "Validation normal": 0.08558415493329605,
+    "Real attacks (test)": 2.27734042600908,
+    "Column permutation (QCAD)": 1.2965734672431593,
+    "Partial permutation (half of features)": 1.0629691782731228,
+    "Uniform in bounding box": 3.3622522577990317,
+    "Gaussian perturbation (sigma = 1)": 2.2989071792095106,
+    "Gaussian perturbation (sigma = 0.3)": 0.7504979098816187
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.992,
+    "Partial permutation (half of features)": 0.992,
+    "Uniform in bounding box": 0.92,
+    "Gaussian perturbation (sigma = 1)": 0.358,
+    "Gaussian perturbation (sigma = 0.3)": 0.652
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.96774775,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 3000.0,
+    "spearman": 0.9056506803089142,
+    "rbf_auroc": 0.9682683750000001,
+    "oracle": 0.972257125
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.96774775,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 3000.0,
+    "spearman": 0.8810089488988572,
+    "rbf_auroc": 0.9682683750000001,
+    "oracle": 0.972257125
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.971033625,
+    "qcad_gamma": 0.2,
+    "qcad_beta": 30.0,
+    "spearman": 0.8801157726833468,
+    "rbf_auroc": 0.9720688750000002,
+    "oracle": 0.972257125
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.970635125,
+    "qcad_gamma": 0.3,
+    "qcad_beta": 30.0,
+    "spearman": 0.9510130109106897,
+    "rbf_auroc": 0.9720688750000002,
+    "oracle": 0.972257125
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.9504752500000001,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 3000.0,
+    "spearman": 0.9344676170219482,
+    "rbf_auroc": 0.9542517500000001,
+    "oracle": 0.972257125
+   }
+  },
+  {
+   "seed": 5,
+   "knn_dist_median": {
+    "Validation normal": 0.10173707016744737,
+    "Real attacks (test)": 2.228982012867357,
+    "Column permutation (QCAD)": 1.1431358935398843,
+    "Partial permutation (half of features)": 0.9950722555126514,
+    "Uniform in bounding box": 3.353119960676706,
+    "Gaussian perturbation (sigma = 1)": 2.2772734584555754,
+    "Gaussian perturbation (sigma = 0.3)": 0.7369755652278274
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.986,
+    "Partial permutation (half of features)": 0.988,
+    "Uniform in bounding box": 0.968,
+    "Gaussian perturbation (sigma = 1)": 0.342,
+    "Gaussian perturbation (sigma = 0.3)": 0.648
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.9655070000000001,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 1000.0,
+    "spearman": 0.8937853616752699,
+    "rbf_auroc": 0.96901275,
+    "oracle": 0.9734550000000001
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.9655070000000001,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 1000.0,
+    "spearman": 0.8720194756892005,
+    "rbf_auroc": 0.96901275,
+    "oracle": 0.9734550000000001
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.9720793750000001,
+    "qcad_gamma": 0.3,
+    "qcad_beta": 10.0,
+    "spearman": 0.8696751797669229,
+    "rbf_auroc": 0.971115875,
+    "oracle": 0.9734550000000001
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.929298375,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 100.0,
+    "spearman": 0.9408065279624912,
+    "rbf_auroc": 0.9718805000000001,
+    "oracle": 0.9734550000000001
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.9512452500000002,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 3000.0,
+    "spearman": 0.9434664021819986,
+    "rbf_auroc": 0.954724125,
+    "oracle": 0.9734550000000001
+   }
+  },
+  {
+   "seed": 6,
+   "knn_dist_median": {
+    "Validation normal": 0.09107083408101217,
+    "Real attacks (test)": 2.192997871154629,
+    "Column permutation (QCAD)": 1.1568221827883853,
+    "Partial permutation (half of features)": 0.9562029147882316,
+    "Uniform in bounding box": 3.244371266713931,
+    "Gaussian perturbation (sigma = 1)": 2.3242674391835023,
+    "Gaussian perturbation (sigma = 0.3)": 0.7521560142114131
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.996,
+    "Partial permutation (half of features)": 0.996,
+    "Uniform in bounding box": 0.99,
+    "Gaussian perturbation (sigma = 1)": 0.38,
+    "Gaussian perturbation (sigma = 0.3)": 0.686
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.97688575,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9270358790814957,
+    "rbf_auroc": 0.973252125,
+    "oracle": 0.9768865000000001
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.973312625,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 3000.0,
+    "spearman": 0.9148905955224549,
+    "rbf_auroc": 0.973252125,
+    "oracle": 0.9768865000000001
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.9740996250000001,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 100.0,
+    "spearman": 0.8658490128165844,
+    "rbf_auroc": 0.972468125,
+    "oracle": 0.9768865000000001
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.972506125,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 300.0,
+    "spearman": 0.908590079986151,
+    "rbf_auroc": 0.972468125,
+    "oracle": 0.9768865000000001
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.9671302500000001,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 10000.0,
+    "spearman": 0.9514346447168069,
+    "rbf_auroc": 0.9670933749999999,
+    "oracle": 0.9768865000000001
+   }
+  },
+  {
+   "seed": 7,
+   "knn_dist_median": {
+    "Validation normal": 0.09111688013868427,
+    "Real attacks (test)": 2.1337835083983343,
+    "Column permutation (QCAD)": 1.130822424624109,
+    "Partial permutation (half of features)": 1.0181171608234325,
+    "Uniform in bounding box": 3.3433337281783446,
+    "Gaussian perturbation (sigma = 1)": 2.255313359924736,
+    "Gaussian perturbation (sigma = 0.3)": 0.7406268887483034
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.994,
+    "Partial permutation (half of features)": 0.994,
+    "Uniform in bounding box": 0.994,
+    "Gaussian perturbation (sigma = 1)": 0.35,
+    "Gaussian perturbation (sigma = 0.3)": 0.692
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.96366575,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 1000.0,
+    "spearman": 0.91938083398749,
+    "rbf_auroc": 0.9626326249999999,
+    "oracle": 0.967878625
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.96366575,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 1000.0,
+    "spearman": 0.902781378135824,
+    "rbf_auroc": 0.962698375,
+    "oracle": 0.967878625
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.9120308750000001,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 100.0,
+    "spearman": 0.848974476324957,
+    "rbf_auroc": 0.911990875,
+    "oracle": 0.967878625
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.9120308750000001,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 100.0,
+    "spearman": 0.9158889880803942,
+    "rbf_auroc": 0.911990875,
+    "oracle": 0.967878625
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.9573153750000001,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 10000.0,
+    "spearman": 0.9501903617686648,
+    "rbf_auroc": 0.9579668749999999,
+    "oracle": 0.967878625
+   }
+  },
+  {
+   "seed": 8,
+   "knn_dist_median": {
+    "Validation normal": 0.09560876828733661,
+    "Real attacks (test)": 2.3865495895384248,
+    "Column permutation (QCAD)": 1.1161088993791977,
+    "Partial permutation (half of features)": 0.9520422543061335,
+    "Uniform in bounding box": 3.286364345095223,
+    "Gaussian perturbation (sigma = 1)": 2.3622234984418258,
+    "Gaussian perturbation (sigma = 0.3)": 0.7600102631978036
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.988,
+    "Partial permutation (half of features)": 0.988,
+    "Uniform in bounding box": 0.994,
+    "Gaussian perturbation (sigma = 1)": 0.362,
+    "Gaussian perturbation (sigma = 0.3)": 0.628
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.970102,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 3000.0,
+    "spearman": 0.9185176836552983,
+    "rbf_auroc": 0.970239625,
+    "oracle": 0.974616125
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.968360625,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9133962987173996,
+    "rbf_auroc": 0.9620093749999999,
+    "oracle": 0.974616125
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.97390325,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 300.0,
+    "spearman": 0.8916324225896074,
+    "rbf_auroc": 0.973946625,
+    "oracle": 0.974616125
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.97390325,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 300.0,
+    "spearman": 0.9449087974705382,
+    "rbf_auroc": 0.973946625,
+    "oracle": 0.974616125
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.962036875,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 10000.0,
+    "spearman": 0.9543313121294773,
+    "rbf_auroc": 0.9620093749999999,
+    "oracle": 0.974616125
+   }
+  },
+  {
+   "seed": 9,
+   "knn_dist_median": {
+    "Validation normal": 0.09961920459411787,
+    "Real attacks (test)": 2.2453548491814193,
+    "Column permutation (QCAD)": 1.1972873447088743,
+    "Partial permutation (half of features)": 1.021632542695027,
+    "Uniform in bounding box": 3.322277688948279,
+    "Gaussian perturbation (sigma = 1)": 2.316517165428883,
+    "Gaussian perturbation (sigma = 0.3)": 0.7631417908745475
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.99,
+    "Partial permutation (half of features)": 0.986,
+    "Uniform in bounding box": 0.988,
+    "Gaussian perturbation (sigma = 1)": 0.362,
+    "Gaussian perturbation (sigma = 0.3)": 0.642
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.971583375,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 3000.0,
+    "spearman": 0.9273628925005072,
+    "rbf_auroc": 0.9716021250000001,
+    "oracle": 0.975787875
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.971583375,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 3000.0,
+    "spearman": 0.9203119716881185,
+    "rbf_auroc": 0.9716021250000001,
+    "oracle": 0.975787875
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.955423,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 100.0,
+    "spearman": 0.8481888059869712,
+    "rbf_auroc": 0.9554395,
+    "oracle": 0.975787875
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.9752993750000001,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9338367558551045,
+    "rbf_auroc": 0.97523925,
+    "oracle": 0.975787875
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.963162375,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 10000.0,
+    "spearman": 0.9447287153709172,
+    "rbf_auroc": 0.963341375,
+    "oracle": 0.975787875
+   }
+  }
+ ],
+ "UNSW-NB15": [
+  {
+   "seed": 0,
+   "knn_dist_median": {
+    "Validation normal": 0.1827118368437008,
+    "Real attacks (test)": 0.9343903221762195,
+    "Column permutation (QCAD)": 1.5531589235308658,
+    "Partial permutation (half of features)": 1.3790893192771174,
+    "Uniform in bounding box": 2.8004467428614275,
+    "Gaussian perturbation (sigma = 1)": 2.26940727307947,
+    "Gaussian perturbation (sigma = 0.3)": 0.7640485990536382
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.982,
+    "Partial permutation (half of features)": 0.984,
+    "Uniform in bounding box": 0.876,
+    "Gaussian perturbation (sigma = 1)": 0.254,
+    "Gaussian perturbation (sigma = 0.3)": 0.744
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.917735375,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 3000.0,
+    "spearman": 0.9466332152163525,
+    "rbf_auroc": 0.9180463750000001,
+    "oracle": 0.9178310000000001
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.9178310000000001,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9471067040276164,
+    "rbf_auroc": 0.9180463750000001,
+    "oracle": 0.9178310000000001
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.834458,
+    "qcad_gamma": 0.2,
+    "qcad_beta": 3.0,
+    "spearman": 0.8767007492764207,
+    "rbf_auroc": 0.8820974999999999,
+    "oracle": 0.9178310000000001
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.9109409999999998,
+    "qcad_gamma": 0.2,
+    "qcad_beta": 30.0,
+    "spearman": 0.9038406051917373,
+    "rbf_auroc": 0.91304375,
+    "oracle": 0.9178310000000001
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.912217125,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 10000.0,
+    "spearman": 0.9617720252103115,
+    "rbf_auroc": 0.912594125,
+    "oracle": 0.9178310000000001
+   }
+  },
+  {
+   "seed": 1,
+   "knn_dist_median": {
+    "Validation normal": 0.21796286853709096,
+    "Real attacks (test)": 0.8149517010870903,
+    "Column permutation (QCAD)": 1.5420146712729847,
+    "Partial permutation (half of features)": 1.2742217460090313,
+    "Uniform in bounding box": 2.7821600867312046,
+    "Gaussian perturbation (sigma = 1)": 2.2674255209339456,
+    "Gaussian perturbation (sigma = 0.3)": 0.7706313675022125
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.99,
+    "Partial permutation (half of features)": 0.996,
+    "Uniform in bounding box": 0.88,
+    "Gaussian perturbation (sigma = 1)": 0.282,
+    "Gaussian perturbation (sigma = 0.3)": 0.788
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.8880152500000001,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9265254507795342,
+    "rbf_auroc": 0.8883714999999999,
+    "oracle": 0.8889812500000002
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.8880152500000001,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9337030149930886,
+    "rbf_auroc": 0.8883714999999999,
+    "oracle": 0.8889812500000002
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.879598,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 300.0,
+    "spearman": 0.8688478030004666,
+    "rbf_auroc": 0.879748,
+    "oracle": 0.8889812500000002
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.879598,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 300.0,
+    "spearman": 0.8917030903475387,
+    "rbf_auroc": 0.879748,
+    "oracle": 0.8889812500000002
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.8880148750000001,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 10000.0,
+    "spearman": 0.9600741173099022,
+    "rbf_auroc": 0.888625625,
+    "oracle": 0.8889812500000002
+   }
+  },
+  {
+   "seed": 2,
+   "knn_dist_median": {
+    "Validation normal": 0.22208703419191322,
+    "Real attacks (test)": 0.8480026246960386,
+    "Column permutation (QCAD)": 1.4972244613083765,
+    "Partial permutation (half of features)": 1.2886558204760663,
+    "Uniform in bounding box": 2.7170971086706937,
+    "Gaussian perturbation (sigma = 1)": 2.3163226965015093,
+    "Gaussian perturbation (sigma = 0.3)": 0.7881248913011489
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.994,
+    "Partial permutation (half of features)": 0.992,
+    "Uniform in bounding box": 0.994,
+    "Gaussian perturbation (sigma = 1)": 0.226,
+    "Gaussian perturbation (sigma = 0.3)": 0.774
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.9023325,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9260456466822057,
+    "rbf_auroc": 0.902618,
+    "oracle": 0.903041375
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.9023325,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9276235559524588,
+    "rbf_auroc": 0.902618,
+    "oracle": 0.903041375
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.8944665,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 300.0,
+    "spearman": 0.8927427444554652,
+    "rbf_auroc": 0.8945912500000001,
+    "oracle": 0.903041375
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.86950425,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 100.0,
+    "spearman": 0.8983891764561902,
+    "rbf_auroc": 0.8945912500000001,
+    "oracle": 0.903041375
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.9014006250000001,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 10000.0,
+    "spearman": 0.9563189631100605,
+    "rbf_auroc": 0.9018712500000001,
+    "oracle": 0.903041375
+   }
+  },
+  {
+   "seed": 3,
+   "knn_dist_median": {
+    "Validation normal": 0.22248885517350372,
+    "Real attacks (test)": 0.8418722340253779,
+    "Column permutation (QCAD)": 1.5115872821425678,
+    "Partial permutation (half of features)": 1.3972112493828641,
+    "Uniform in bounding box": 2.8299970233923757,
+    "Gaussian perturbation (sigma = 1)": 2.240274988079083,
+    "Gaussian perturbation (sigma = 0.3)": 0.7798180288865904
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.976,
+    "Partial permutation (half of features)": 0.974,
+    "Uniform in bounding box": 0.894,
+    "Gaussian perturbation (sigma = 1)": 0.298,
+    "Gaussian perturbation (sigma = 0.3)": 0.776
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.901444625,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9115577867000734,
+    "rbf_auroc": 0.901787875,
+    "oracle": 0.901444625
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.901444625,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.915952104024384,
+    "rbf_auroc": 0.901787875,
+    "oracle": 0.901444625
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.85748025,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 100.0,
+    "spearman": 0.9007422969709346,
+    "rbf_auroc": 0.85649375,
+    "oracle": 0.901444625
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.85748025,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 100.0,
+    "spearman": 0.9146640278102761,
+    "rbf_auroc": 0.85649375,
+    "oracle": 0.901444625
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.89538175,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 300.0,
+    "spearman": 0.9415968063187692,
+    "rbf_auroc": 0.89524,
+    "oracle": 0.901444625
+   }
+  },
+  {
+   "seed": 4,
+   "knn_dist_median": {
+    "Validation normal": 0.21467178455038674,
+    "Real attacks (test)": 0.8731564111986007,
+    "Column permutation (QCAD)": 1.7066371578114041,
+    "Partial permutation (half of features)": 1.4862956370721438,
+    "Uniform in bounding box": 3.032545614059455,
+    "Gaussian perturbation (sigma = 1)": 2.312506858994814,
+    "Gaussian perturbation (sigma = 0.3)": 0.7877501085155518
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.982,
+    "Partial permutation (half of features)": 0.99,
+    "Uniform in bounding box": 0.514,
+    "Gaussian perturbation (sigma = 1)": 0.298,
+    "Gaussian perturbation (sigma = 0.3)": 0.792
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.902865,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9340118343408833,
+    "rbf_auroc": 0.903162,
+    "oracle": 0.902865
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.902865,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9302633299315051,
+    "rbf_auroc": 0.903162,
+    "oracle": 0.902865
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.89403225,
+    "qcad_gamma": 0.3,
+    "qcad_beta": 10.0,
+    "spearman": 0.8472809242233746,
+    "rbf_auroc": 0.903162,
+    "oracle": 0.902865
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.8965709999999999,
+    "qcad_gamma": 0.2,
+    "qcad_beta": 100.0,
+    "spearman": 0.8959772239918431,
+    "rbf_auroc": 0.903162,
+    "oracle": 0.902865
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.902865,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9576489152092739,
+    "rbf_auroc": 0.903162,
+    "oracle": 0.902865
+   }
+  },
+  {
+   "seed": 5,
+   "knn_dist_median": {
+    "Validation normal": 0.20833834775451304,
+    "Real attacks (test)": 0.8538730991512551,
+    "Column permutation (QCAD)": 1.5732075975762776,
+    "Partial permutation (half of features)": 1.4305257664844302,
+    "Uniform in bounding box": 2.9945364871757327,
+    "Gaussian perturbation (sigma = 1)": 2.268564488703457,
+    "Gaussian perturbation (sigma = 0.3)": 0.7785639793818016
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.982,
+    "Partial permutation (half of features)": 0.98,
+    "Uniform in bounding box": 0.526,
+    "Gaussian perturbation (sigma = 1)": 0.248,
+    "Gaussian perturbation (sigma = 0.3)": 0.758
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.895311875,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 3000.0,
+    "spearman": 0.9437276276615872,
+    "rbf_auroc": 0.8957271249999998,
+    "oracle": 0.895311875
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.895311875,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 3000.0,
+    "spearman": 0.9430604019679812,
+    "rbf_auroc": 0.8957271249999998,
+    "oracle": 0.895311875
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.89029475,
+    "qcad_gamma": 0.5,
+    "qcad_beta": 3.0,
+    "spearman": 0.8550426371899663,
+    "rbf_auroc": 0.8957271249999998,
+    "oracle": 0.895311875
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.895311875,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 3000.0,
+    "spearman": 0.8980948001569984,
+    "rbf_auroc": 0.8957271249999998,
+    "oracle": 0.895311875
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.895311875,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 3000.0,
+    "spearman": 0.959127917995086,
+    "rbf_auroc": 0.8957271249999998,
+    "oracle": 0.895311875
+   }
+  },
+  {
+   "seed": 6,
+   "knn_dist_median": {
+    "Validation normal": 0.20498104905106687,
+    "Real attacks (test)": 0.8740751445354435,
+    "Column permutation (QCAD)": 1.5812011497972458,
+    "Partial permutation (half of features)": 1.366723118443148,
+    "Uniform in bounding box": 2.7990692502604952,
+    "Gaussian perturbation (sigma = 1)": 2.327435379912158,
+    "Gaussian perturbation (sigma = 0.3)": 0.7833627236959493
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.992,
+    "Partial permutation (half of features)": 0.992,
+    "Uniform in bounding box": 0.902,
+    "Gaussian perturbation (sigma = 1)": 0.228,
+    "Gaussian perturbation (sigma = 0.3)": 0.772
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.89766175,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9321052773945738,
+    "rbf_auroc": 0.8979965,
+    "oracle": 0.89896975
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.8945622500000001,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 1000.0,
+    "spearman": 0.933687684276015,
+    "rbf_auroc": 0.8979965,
+    "oracle": 0.89896975
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.89766175,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.8903039948154837,
+    "rbf_auroc": 0.8598064999999999,
+    "oracle": 0.89896975
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.893874,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 300.0,
+    "spearman": 0.9059527351745157,
+    "rbf_auroc": 0.8598064999999999,
+    "oracle": 0.89896975
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.888775375,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 10000.0,
+    "spearman": 0.9496560181052593,
+    "rbf_auroc": 0.889262375,
+    "oracle": 0.89896975
+   }
+  },
+  {
+   "seed": 7,
+   "knn_dist_median": {
+    "Validation normal": 0.21157412328056416,
+    "Real attacks (test)": 0.8181062647121758,
+    "Column permutation (QCAD)": 1.5802616726533443,
+    "Partial permutation (half of features)": 1.4397792524692334,
+    "Uniform in bounding box": 3.1391556925125768,
+    "Gaussian perturbation (sigma = 1)": 2.261893246416944,
+    "Gaussian perturbation (sigma = 0.3)": 0.7784924843467447
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.984,
+    "Partial permutation (half of features)": 0.978,
+    "Uniform in bounding box": 0.514,
+    "Gaussian perturbation (sigma = 1)": 0.292,
+    "Gaussian perturbation (sigma = 0.3)": 0.77
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.900143,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9321226985866878,
+    "rbf_auroc": 0.9005167500000001,
+    "oracle": 0.90488375
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.900143,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9403257256162199,
+    "rbf_auroc": 0.9005167500000001,
+    "oracle": 0.90488375
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.8923045,
+    "qcad_gamma": 0.3,
+    "qcad_beta": 10.0,
+    "spearman": 0.8372675960587617,
+    "rbf_auroc": 0.8621445000000001,
+    "oracle": 0.90488375
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.8631695000000001,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 100.0,
+    "spearman": 0.881151605945018,
+    "rbf_auroc": 0.8621445000000001,
+    "oracle": 0.90488375
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.894233625,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 10000.0,
+    "spearman": 0.9510306025791841,
+    "rbf_auroc": 0.9012830000000001,
+    "oracle": 0.90488375
+   }
+  },
+  {
+   "seed": 8,
+   "knn_dist_median": {
+    "Validation normal": 0.20447730132660785,
+    "Real attacks (test)": 0.8673829607029571,
+    "Column permutation (QCAD)": 1.5696888602321493,
+    "Partial permutation (half of features)": 1.3540046317646615,
+    "Uniform in bounding box": 2.715019143189373,
+    "Gaussian perturbation (sigma = 1)": 2.3532567357335625,
+    "Gaussian perturbation (sigma = 0.3)": 0.7921571513151344
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.984,
+    "Partial permutation (half of features)": 0.992,
+    "Uniform in bounding box": 0.864,
+    "Gaussian perturbation (sigma = 1)": 0.21,
+    "Gaussian perturbation (sigma = 0.3)": 0.742
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.8917748750000001,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 3000.0,
+    "spearman": 0.9315778084340935,
+    "rbf_auroc": 0.8921129999999999,
+    "oracle": 0.8917748750000001
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.8911065,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9221464830894354,
+    "rbf_auroc": 0.891426125,
+    "oracle": 0.8917748750000001
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.8861282500000001,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 300.0,
+    "spearman": 0.8915848413535666,
+    "rbf_auroc": 0.8864745,
+    "oracle": 0.8917748750000001
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.8911065,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.8967783818875275,
+    "rbf_auroc": 0.891426125,
+    "oracle": 0.8917748750000001
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.8867430000000001,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 3000.0,
+    "spearman": 0.9612918932078229,
+    "rbf_auroc": 0.8917772499999999,
+    "oracle": 0.8917748750000001
+   }
+  },
+  {
+   "seed": 9,
+   "knn_dist_median": {
+    "Validation normal": 0.20802695385881678,
+    "Real attacks (test)": 0.9683705999962542,
+    "Column permutation (QCAD)": 1.5324042223888754,
+    "Partial permutation (half of features)": 1.3946090259573833,
+    "Uniform in bounding box": 3.045919442492539,
+    "Gaussian perturbation (sigma = 1)": 2.2683687410876643,
+    "Gaussian perturbation (sigma = 0.3)": 0.7623111863993048
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.992,
+    "Partial permutation (half of features)": 0.994,
+    "Uniform in bounding box": 0.524,
+    "Gaussian perturbation (sigma = 1)": 0.234,
+    "Gaussian perturbation (sigma = 0.3)": 0.78
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.9093015,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.919517429211634,
+    "rbf_auroc": 0.9094220000000001,
+    "oracle": 0.9093015
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.9093015,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9179485330292176,
+    "rbf_auroc": 0.9094220000000001,
+    "oracle": 0.9093015
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.908563,
+    "qcad_gamma": 0.5,
+    "qcad_beta": 10.0,
+    "spearman": 0.8950167146633039,
+    "rbf_auroc": 0.9094220000000001,
+    "oracle": 0.9093015
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.908563,
+    "qcad_gamma": 0.5,
+    "qcad_beta": 10.0,
+    "spearman": 0.93458184090879,
+    "rbf_auroc": 0.9094220000000001,
+    "oracle": 0.9093015
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.90912025,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 3000.0,
+    "spearman": 0.9451156835902557,
+    "rbf_auroc": 0.9092222499999999,
+    "oracle": 0.9093015
+   }
+  }
+ ],
+ "Edge-IIoTset": [
+  {
+   "seed": 0,
+   "knn_dist_median": {
+    "Validation normal": 0.00512617502809753,
+    "Real attacks (test)": 1.0749935590656692,
+    "Column permutation (QCAD)": 0.3071927779236756,
+    "Partial permutation (half of features)": 0.23506125883398318,
+    "Uniform in bounding box": 2.79093813161695,
+    "Gaussian perturbation (sigma = 1)": 2.4519492668672163,
+    "Gaussian perturbation (sigma = 0.3)": 0.7459522733434589
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 1.0,
+    "Partial permutation (half of features)": 1.0,
+    "Uniform in bounding box": 1.0,
+    "Gaussian perturbation (sigma = 1)": 0.114,
+    "Gaussian perturbation (sigma = 0.3)": 0.318
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.9981839532996384,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 3000.0,
+    "spearman": 0.772100110680028,
+    "rbf_auroc": 0.9982192662105522,
+    "oracle": 0.9983845948389216
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.998187163564267,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 10000.0,
+    "spearman": 0.5992845373063426,
+    "rbf_auroc": 0.9981910158818211,
+    "oracle": 0.9983845948389216
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.9975415793474688,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 300.0,
+    "spearman": 0.8654867905007251,
+    "rbf_auroc": 0.9975601988823143,
+    "oracle": 0.9983845948389216
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.9981418988330046,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.8489941170719572,
+    "rbf_auroc": 0.9982022518080211,
+    "oracle": 0.9983845948389216
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.9981839532996384,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 3000.0,
+    "spearman": 0.9593751410423412,
+    "rbf_auroc": 0.9982192662105522,
+    "oracle": 0.9983845948389216
+   }
+  },
+  {
+   "seed": 1,
+   "knn_dist_median": {
+    "Validation normal": 0.0034092526048657406,
+    "Real attacks (test)": 1.0829328889316296,
+    "Column permutation (QCAD)": 0.2836429352706355,
+    "Partial permutation (half of features)": 0.242737188219237,
+    "Uniform in bounding box": 1.9974105075182493,
+    "Gaussian perturbation (sigma = 1)": 2.460433421399728,
+    "Gaussian perturbation (sigma = 0.3)": 0.7443202892478622
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.998,
+    "Partial permutation (half of features)": 1.0,
+    "Uniform in bounding box": 1.0,
+    "Gaussian perturbation (sigma = 1)": 0.002,
+    "Gaussian perturbation (sigma = 0.3)": 0.1
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.9963688696786653,
+    "qcad_gamma": 0.5,
+    "qcad_beta": 1000.0,
+    "spearman": 0.7791077208832626,
+    "rbf_auroc": 0.9968115651709402,
+    "oracle": 0.9973521737343852
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.9959679076265615,
+    "qcad_gamma": 0.2,
+    "qcad_beta": 10000.0,
+    "spearman": 0.617470904744045,
+    "rbf_auroc": 0.9968115651709402,
+    "oracle": 0.9973521737343852
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.996925529565253,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 3000.0,
+    "spearman": 0.8260700707876666,
+    "rbf_auroc": 0.9969589163173899,
+    "oracle": 0.9973521737343852
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.9968802648339907,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.7824431933550938,
+    "rbf_auroc": 0.9969428649942472,
+    "oracle": 0.9973521737343852
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.9906992213182118,
+    "qcad_gamma": 2.0,
+    "qcad_beta": 1.0,
+    "spearman": 0.8707247157435897,
+    "rbf_auroc": 0.9968115651709402,
+    "oracle": 0.9973521737343852
+   }
+  },
+  {
+   "seed": 2,
+   "knn_dist_median": {
+    "Validation normal": 0.004075307662884257,
+    "Real attacks (test)": 1.0738865457954752,
+    "Column permutation (QCAD)": 0.2988717932077766,
+    "Partial permutation (half of features)": 0.23230617665029915,
+    "Uniform in bounding box": 3.75671744131928,
+    "Gaussian perturbation (sigma = 1)": 2.503955845789479,
+    "Gaussian perturbation (sigma = 0.3)": 0.7534987059120546
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.982,
+    "Partial permutation (half of features)": 0.984,
+    "Uniform in bounding box": 0.018,
+    "Gaussian perturbation (sigma = 1)": 0.004,
+    "Gaussian perturbation (sigma = 0.3)": 0.078
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.9966606827333991,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 10000.0,
+    "spearman": 0.7336720571229605,
+    "rbf_auroc": 0.9974070692595333,
+    "oracle": 0.998025045200526
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.9966947115384616,
+    "qcad_gamma": 0.2,
+    "qcad_beta": 3000.0,
+    "spearman": 0.6511566049143703,
+    "rbf_auroc": 0.9974070692595333,
+    "oracle": 0.998025045200526
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.9963319516354372,
+    "qcad_gamma": 1.0,
+    "qcad_beta": 1.0,
+    "spearman": 0.8347029654621391,
+    "rbf_auroc": 0.9971297023956279,
+    "oracle": 0.998025045200526
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.998025045200526,
+    "qcad_gamma": 1.0,
+    "qcad_beta": 3.0,
+    "spearman": 0.8990119064247069,
+    "rbf_auroc": 0.9974070692595333,
+    "oracle": 0.998025045200526
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.9965621276093032,
+    "qcad_gamma": 2.0,
+    "qcad_beta": 10.0,
+    "spearman": 0.9283287764153362,
+    "rbf_auroc": 0.9974070692595333,
+    "oracle": 0.998025045200526
+   }
+  },
+  {
+   "seed": 3,
+   "knn_dist_median": {
+    "Validation normal": 0.004611885640245422,
+    "Real attacks (test)": 1.0787942254280256,
+    "Column permutation (QCAD)": 0.31701966726173075,
+    "Partial permutation (half of features)": 0.24094930764015454,
+    "Uniform in bounding box": 3.087364286373429,
+    "Gaussian perturbation (sigma = 1)": 2.4808537973530598,
+    "Gaussian perturbation (sigma = 0.3)": 0.7436077523623457
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.99,
+    "Partial permutation (half of features)": 0.99,
+    "Uniform in bounding box": 0.486,
+    "Gaussian perturbation (sigma = 1)": 0.154,
+    "Gaussian perturbation (sigma = 0.3)": 0.284
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.9948661448060487,
+    "qcad_gamma": 0.3,
+    "qcad_beta": 1000.0,
+    "spearman": 0.6702086653504513,
+    "rbf_auroc": 0.995870636608317,
+    "oracle": 0.9965682271120972
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.9958789832963512,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 10000.0,
+    "spearman": 0.5951504522938554,
+    "rbf_auroc": 0.995870636608317,
+    "oracle": 0.9965682271120972
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.9955801076594346,
+    "qcad_gamma": 1.0,
+    "qcad_beta": 3.0,
+    "spearman": 0.8248806914304455,
+    "rbf_auroc": 0.9957746496959238,
+    "oracle": 0.9965682271120972
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.9955801076594346,
+    "qcad_gamma": 1.0,
+    "qcad_beta": 3.0,
+    "spearman": 0.8929668916837774,
+    "rbf_auroc": 0.995870636608317,
+    "oracle": 0.9965682271120972
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.99597336507643,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 3000.0,
+    "spearman": 0.9135124539444658,
+    "rbf_auroc": 0.995870636608317,
+    "oracle": 0.9965682271120972
+   }
+  },
+  {
+   "seed": 4,
+   "knn_dist_median": {
+    "Validation normal": 0.004577792896928935,
+    "Real attacks (test)": 1.0515344784451166,
+    "Column permutation (QCAD)": 0.30737854574907963,
+    "Partial permutation (half of features)": 0.2401386903200901,
+    "Uniform in bounding box": 2.9015702210751684,
+    "Gaussian perturbation (sigma = 1)": 2.4879075237685484,
+    "Gaussian perturbation (sigma = 0.3)": 0.7490007494786628
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.99,
+    "Partial permutation (half of features)": 0.994,
+    "Uniform in bounding box": 0.968,
+    "Gaussian perturbation (sigma = 1)": 0.098,
+    "Gaussian perturbation (sigma = 0.3)": 0.32
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.9979101177268245,
+    "qcad_gamma": 0.3,
+    "qcad_beta": 300.0,
+    "spearman": 0.6791517141262793,
+    "rbf_auroc": 0.9983043382232084,
+    "oracle": 0.998316216202334
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.9979101177268245,
+    "qcad_gamma": 0.3,
+    "qcad_beta": 300.0,
+    "spearman": 0.5923359556387079,
+    "rbf_auroc": 0.9983043382232084,
+    "oracle": 0.998316216202334
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.9980902135724853,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.8565562065047694,
+    "rbf_auroc": 0.998149924494576,
+    "oracle": 0.998316216202334
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.9974995248808349,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 300.0,
+    "spearman": 0.880311589680936,
+    "rbf_auroc": 0.9975097977276463,
+    "oracle": 0.998316216202334
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.998228575977975,
+    "qcad_gamma": 0.3,
+    "qcad_beta": 100.0,
+    "spearman": 0.9412116376948463,
+    "rbf_auroc": 0.9981810640614727,
+    "oracle": 0.998316216202334
+   }
+  },
+  {
+   "seed": 5,
+   "knn_dist_median": {
+    "Validation normal": 0.004025224884566485,
+    "Real attacks (test)": 1.0718459715923019,
+    "Column permutation (QCAD)": 0.29280473995407263,
+    "Partial permutation (half of features)": 0.23745162403691678,
+    "Uniform in bounding box": 1.9772037286592727,
+    "Gaussian perturbation (sigma = 1)": 2.4456830067365516,
+    "Gaussian perturbation (sigma = 0.3)": 0.7447033948962871
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.996,
+    "Partial permutation (half of features)": 0.996,
+    "Uniform in bounding box": 0.988,
+    "Gaussian perturbation (sigma = 1)": 0.138,
+    "Gaussian perturbation (sigma = 0.3)": 0.326
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.9955653404421434,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 10000.0,
+    "spearman": 0.7169356238625519,
+    "rbf_auroc": 0.9955630932569035,
+    "oracle": 0.998075446355194
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.9957030607947075,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 3000.0,
+    "spearman": 0.6549827559001871,
+    "rbf_auroc": 0.9955630932569035,
+    "oracle": 0.998075446355194
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.998075446355194,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.8991673152528908,
+    "rbf_auroc": 0.9981473562828731,
+    "oracle": 0.998075446355194
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.9970654971030573,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 300.0,
+    "spearman": 0.8645975037552145,
+    "rbf_auroc": 0.9970796222674227,
+    "oracle": 0.998075446355194
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.9955653404421434,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 10000.0,
+    "spearman": 0.8972120109759693,
+    "rbf_auroc": 0.9955630932569035,
+    "oracle": 0.998075446355194
+   }
+  },
+  {
+   "seed": 6,
+   "knn_dist_median": {
+    "Validation normal": 0.004244177551735444,
+    "Real attacks (test)": 1.068761435561564,
+    "Column permutation (QCAD)": 0.2846773325673241,
+    "Partial permutation (half of features)": 0.23807312596560493,
+    "Uniform in bounding box": 3.178676489677573,
+    "Gaussian perturbation (sigma = 1)": 2.4819262492866363,
+    "Gaussian perturbation (sigma = 0.3)": 0.7465356668523782
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.994,
+    "Partial permutation (half of features)": 0.998,
+    "Uniform in bounding box": 0.006,
+    "Gaussian perturbation (sigma = 1)": 0.008,
+    "Gaussian perturbation (sigma = 0.3)": 0.114
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.9971746461004274,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 10000.0,
+    "spearman": 0.6423955259858309,
+    "rbf_auroc": 0.9984061036119329,
+    "oracle": 0.9985329090647601
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.9971746461004274,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 10000.0,
+    "spearman": 0.5078004720297704,
+    "rbf_auroc": 0.9984061036119329,
+    "oracle": 0.9985329090647601
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.9984802607248521,
+    "qcad_gamma": 1.0,
+    "qcad_beta": 1.0,
+    "spearman": 0.7661066805401725,
+    "rbf_auroc": 0.9984061036119329,
+    "oracle": 0.9985329090647601
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.9984802607248521,
+    "qcad_gamma": 1.0,
+    "qcad_beta": 1.0,
+    "spearman": 0.8304547468700243,
+    "rbf_auroc": 0.9984061036119329,
+    "oracle": 0.9985329090647601
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.9968256903353057,
+    "qcad_gamma": 2.0,
+    "qcad_beta": 3.0,
+    "spearman": 0.8930564131056378,
+    "rbf_auroc": 0.9984061036119329,
+    "oracle": 0.9985329090647601
+   }
+  },
+  {
+   "seed": 7,
+   "knn_dist_median": {
+    "Validation normal": 0.00410772478107301,
+    "Real attacks (test)": 1.0430428923939077,
+    "Column permutation (QCAD)": 0.31367510212086647,
+    "Partial permutation (half of features)": 0.24492385779579598,
+    "Uniform in bounding box": 3.257802569558829,
+    "Gaussian perturbation (sigma = 1)": 2.4752391707999744,
+    "Gaussian perturbation (sigma = 0.3)": 0.7387954762683573
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.978,
+    "Partial permutation (half of features)": 0.986,
+    "Uniform in bounding box": 0.156,
+    "Gaussian perturbation (sigma = 1)": 0.07,
+    "Gaussian perturbation (sigma = 0.3)": 0.176
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.9947916666666667,
+    "qcad_gamma": 0.5,
+    "qcad_beta": 1000.0,
+    "spearman": 0.7537802283091047,
+    "rbf_auroc": 0.9975547414324458,
+    "oracle": 0.9985476762820513
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.9947916666666667,
+    "qcad_gamma": 0.5,
+    "qcad_beta": 1000.0,
+    "spearman": 0.5941752606503852,
+    "rbf_auroc": 0.9975547414324458,
+    "oracle": 0.9985476762820513
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.9972943889710717,
+    "qcad_gamma": 0.5,
+    "qcad_beta": 10.0,
+    "spearman": 0.7928895845012917,
+    "rbf_auroc": 0.997227936493261,
+    "oracle": 0.9985476762820513
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.9972943889710717,
+    "qcad_gamma": 0.5,
+    "qcad_beta": 10.0,
+    "spearman": 0.8403190406890411,
+    "rbf_auroc": 0.997227936493261,
+    "oracle": 0.9985476762820513
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.9969181459566075,
+    "qcad_gamma": 2.0,
+    "qcad_beta": 3.0,
+    "spearman": 0.9021221153188907,
+    "rbf_auroc": 0.9975547414324458,
+    "oracle": 0.9985476762820513
+   }
+  },
+  {
+   "seed": 8,
+   "knn_dist_median": {
+    "Validation normal": 0.004061093919660301,
+    "Real attacks (test)": 1.0741390344751238,
+    "Column permutation (QCAD)": 0.2930658569188537,
+    "Partial permutation (half of features)": 0.23290918688586956,
+    "Uniform in bounding box": 1.8833618792118036,
+    "Gaussian perturbation (sigma = 1)": 2.49109305910643,
+    "Gaussian perturbation (sigma = 0.3)": 0.7525123246180203
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.996,
+    "Partial permutation (half of features)": 0.996,
+    "Uniform in bounding box": 0.998,
+    "Gaussian perturbation (sigma = 1)": 0.156,
+    "Gaussian perturbation (sigma = 0.3)": 0.338
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.9972597181130834,
+    "qcad_gamma": 1.0,
+    "qcad_beta": 30.0,
+    "spearman": 0.7475644117845952,
+    "rbf_auroc": 0.9980526534763313,
+    "oracle": 0.9980539375821827
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.9972597181130834,
+    "qcad_gamma": 1.0,
+    "qcad_beta": 30.0,
+    "spearman": 0.606128093521125,
+    "rbf_auroc": 0.9980526534763313,
+    "oracle": 0.9980539375821827
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.9978821884245562,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 1000.0,
+    "spearman": 0.9223729711050916,
+    "rbf_auroc": 0.9979579506697897,
+    "oracle": 0.9980539375821827
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.997133875739645,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 300.0,
+    "spearman": 0.815935948487144,
+    "rbf_auroc": 0.9971480009040105,
+    "oracle": 0.9980539375821827
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.9980510483440171,
+    "qcad_gamma": 0.05,
+    "qcad_beta": 10000.0,
+    "spearman": 0.9347976248279675,
+    "rbf_auroc": 0.9980526534763313,
+    "oracle": 0.9980539375821827
+   }
+  },
+  {
+   "seed": 9,
+   "knn_dist_median": {
+    "Validation normal": 0.004369933922037576,
+    "Real attacks (test)": 1.0662059821332672,
+    "Column permutation (QCAD)": 0.2951998939399636,
+    "Partial permutation (half of features)": 0.23650148761611192,
+    "Uniform in bounding box": 2.6609670903159865,
+    "Gaussian perturbation (sigma = 1)": 2.4687524702711148,
+    "Gaussian perturbation (sigma = 0.3)": 0.754162299811266
+   },
+   "within_normal_range": {
+    "Column permutation (QCAD)": 0.992,
+    "Partial permutation (half of features)": 0.988,
+    "Uniform in bounding box": 0.256,
+    "Gaussian perturbation (sigma = 1)": 0.106,
+    "Gaussian perturbation (sigma = 0.3)": 0.212
+   },
+   "Column permutation (QCAD)": {
+    "qcad_auroc": 0.9957245695677186,
+    "qcad_gamma": 0.2,
+    "qcad_beta": 3000.0,
+    "spearman": 0.7608547663593535,
+    "rbf_auroc": 0.997444629355687,
+    "oracle": 0.9978549011752137
+   },
+   "Partial permutation (half of features)": {
+    "qcad_auroc": 0.9960690309623603,
+    "qcad_gamma": 0.1,
+    "qcad_beta": 10000.0,
+    "spearman": 0.7146991862588193,
+    "rbf_auroc": 0.997444629355687,
+    "oracle": 0.9978549011752137
+   },
+   "Uniform in bounding box": {
+    "qcad_auroc": 0.9960642155654175,
+    "qcad_gamma": 2.0,
+    "qcad_beta": 3.0,
+    "spearman": 0.7664131276483115,
+    "rbf_auroc": 0.997444629355687,
+    "oracle": 0.9978549011752137
+   },
+   "Gaussian perturbation (sigma = 1)": {
+    "qcad_auroc": 0.9968712760930308,
+    "qcad_gamma": 0.5,
+    "qcad_beta": 10.0,
+    "spearman": 0.759524028887565,
+    "rbf_auroc": 0.997444629355687,
+    "oracle": 0.9978549011752137
+   },
+   "Gaussian perturbation (sigma = 0.3)": {
+    "qcad_auroc": 0.9960468801364234,
+    "qcad_gamma": 2.0,
+    "qcad_beta": 10.0,
+    "spearman": 0.8912177090763453,
+    "rbf_auroc": 0.997444629355687,
+    "oracle": 0.9978549011752137
+   }
+  }
+ ]
+}

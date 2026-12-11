@@ -1,0 +1,689 @@
+{
+ "backend": "fake_torino",
+ "backend_qubits": 133,
+ "results": {
+  "4": {
+   "logical_feature_map": {
+    "qubits": 4,
+    "depth": 28,
+    "cx": 16,
+    "rz": 16,
+    "h": 8
+   },
+   "projected_Z_alltoall": {
+    "depth": 33,
+    "depth_2q": 16,
+    "two_qubit": 16,
+    "one_qubit": 40,
+    "measure": 4,
+    "ops": {
+     "rz": 32,
+     "cx": 16,
+     "sx": 8,
+     "measure": 4,
+     "barrier": 1
+    },
+    "active_qubits": 4
+   },
+   "projected_Z_torino": {
+    "depth": 105,
+    "depth_2q": 25,
+    "two_qubit": 25,
+    "one_qubit": 118,
+    "measure": 4,
+    "ops": {
+     "rz": 63,
+     "sx": 55,
+     "cz": 25,
+     "measure": 4,
+     "barrier": 1
+    },
+    "active_qubits": 4,
+    "esp": 0.8605036150439481
+   },
+   "projected_X_alltoall": {
+    "depth": 36,
+    "depth_2q": 16,
+    "two_qubit": 16,
+    "one_qubit": 52,
+    "measure": 4,
+    "ops": {
+     "rz": 40,
+     "cx": 16,
+     "sx": 12,
+     "measure": 4,
+     "barrier": 1
+    },
+    "active_qubits": 4
+   },
+   "projected_X_torino": {
+    "depth": 105,
+    "depth_2q": 25,
+    "two_qubit": 25,
+    "one_qubit": 123,
+    "measure": 4,
+    "ops": {
+     "rz": 65,
+     "sx": 56,
+     "cz": 25,
+     "measure": 4,
+     "x": 2,
+     "barrier": 1
+    },
+    "active_qubits": 4,
+    "esp": 0.8599687842087145
+   },
+   "projected_Y_alltoall": {
+    "depth": 36,
+    "depth_2q": 16,
+    "two_qubit": 16,
+    "one_qubit": 50,
+    "measure": 4,
+    "ops": {
+     "rz": 37,
+     "cx": 16,
+     "sx": 12,
+     "measure": 4,
+     "x": 1,
+     "barrier": 1
+    },
+    "active_qubits": 4
+   },
+   "projected_Y_torino": {
+    "depth": 103,
+    "depth_2q": 25,
+    "two_qubit": 25,
+    "one_qubit": 122,
+    "measure": 4,
+    "ops": {
+     "rz": 63,
+     "sx": 57,
+     "cz": 25,
+     "measure": 4,
+     "x": 2,
+     "barrier": 1
+    },
+    "active_qubits": 4,
+    "esp": 0.8597653858662289
+   },
+   "fidelity_alltoall": {
+    "depth": 63,
+    "depth_2q": 30,
+    "two_qubit": 30,
+    "one_qubit": 80,
+    "measure": 4,
+    "ops": {
+     "rz": 64,
+     "cx": 30,
+     "sx": 16,
+     "measure": 4,
+     "barrier": 1
+    },
+    "active_qubits": 4
+   },
+   "fidelity_torino": {
+    "depth": 199,
+    "depth_2q": 48,
+    "two_qubit": 48,
+    "one_qubit": 220,
+    "measure": 4,
+    "ops": {
+     "rz": 116,
+     "sx": 104,
+     "cz": 48,
+     "measure": 4,
+     "barrier": 1
+    },
+    "active_qubits": 4,
+    "esp": 0.7935181842179929
+   }
+  },
+  "6": {
+   "logical_feature_map": {
+    "qubits": 6,
+    "depth": 40,
+    "cx": 24,
+    "rz": 24,
+    "h": 12
+   },
+   "projected_Z_alltoall": {
+    "depth": 45,
+    "depth_2q": 24,
+    "two_qubit": 24,
+    "one_qubit": 60,
+    "measure": 6,
+    "ops": {
+     "rz": 48,
+     "cx": 24,
+     "sx": 12,
+     "measure": 6,
+     "barrier": 1
+    },
+    "active_qubits": 6
+   },
+   "projected_Z_torino": {
+    "depth": 145,
+    "depth_2q": 40,
+    "two_qubit": 46,
+    "one_qubit": 198,
+    "measure": 6,
+    "ops": {
+     "rz": 99,
+     "sx": 97,
+     "cz": 46,
+     "measure": 6,
+     "x": 2,
+     "barrier": 1
+    },
+    "active_qubits": 6,
+    "esp": 0.7605084965146043
+   },
+   "projected_X_alltoall": {
+    "depth": 48,
+    "depth_2q": 24,
+    "two_qubit": 24,
+    "one_qubit": 78,
+    "measure": 6,
+    "ops": {
+     "rz": 60,
+     "cx": 24,
+     "sx": 18,
+     "measure": 6,
+     "barrier": 1
+    },
+    "active_qubits": 6
+   },
+   "projected_X_torino": {
+    "depth": 144,
+    "depth_2q": 40,
+    "two_qubit": 46,
+    "one_qubit": 209,
+    "measure": 6,
+    "ops": {
+     "rz": 105,
+     "sx": 99,
+     "cz": 46,
+     "measure": 6,
+     "x": 5,
+     "barrier": 1
+    },
+    "active_qubits": 6,
+    "esp": 0.7596724260097357
+   },
+   "projected_Y_alltoall": {
+    "depth": 48,
+    "depth_2q": 24,
+    "two_qubit": 24,
+    "one_qubit": 74,
+    "measure": 6,
+    "ops": {
+     "rz": 55,
+     "cx": 24,
+     "sx": 18,
+     "measure": 6,
+     "x": 1,
+     "barrier": 1
+    },
+    "active_qubits": 6
+   },
+   "projected_Y_torino": {
+    "depth": 142,
+    "depth_2q": 40,
+    "two_qubit": 46,
+    "one_qubit": 206,
+    "measure": 6,
+    "ops": {
+     "rz": 101,
+     "sx": 100,
+     "cz": 46,
+     "measure": 6,
+     "x": 5,
+     "barrier": 1
+    },
+    "active_qubits": 6,
+    "esp": 0.7595136682003362
+   },
+   "fidelity_alltoall": {
+    "depth": 87,
+    "depth_2q": 46,
+    "two_qubit": 46,
+    "one_qubit": 120,
+    "measure": 6,
+    "ops": {
+     "rz": 96,
+     "cx": 46,
+     "sx": 24,
+     "measure": 6,
+     "barrier": 1
+    },
+    "active_qubits": 6
+   },
+   "fidelity_torino": {
+    "depth": 286,
+    "depth_2q": 78,
+    "two_qubit": 90,
+    "one_qubit": 385,
+    "measure": 6,
+    "ops": {
+     "rz": 193,
+     "sx": 187,
+     "cz": 90,
+     "measure": 6,
+     "x": 5,
+     "barrier": 1
+    },
+    "active_qubits": 6,
+    "esp": 0.644764911469055
+   }
+  },
+  "8": {
+   "logical_feature_map": {
+    "qubits": 8,
+    "depth": 52,
+    "cx": 32,
+    "rz": 32,
+    "h": 16
+   },
+   "projected_Z_alltoall": {
+    "depth": 57,
+    "depth_2q": 32,
+    "two_qubit": 32,
+    "one_qubit": 80,
+    "measure": 8,
+    "ops": {
+     "rz": 64,
+     "cx": 32,
+     "sx": 16,
+     "measure": 8,
+     "barrier": 1
+    },
+    "active_qubits": 8
+   },
+   "projected_Z_torino": {
+    "depth": 195,
+    "depth_2q": 56,
+    "two_qubit": 56,
+    "one_qubit": 243,
+    "measure": 8,
+    "ops": {
+     "sx": 124,
+     "rz": 118,
+     "cz": 56,
+     "measure": 8,
+     "x": 1,
+     "barrier": 1
+    },
+    "active_qubits": 12,
+    "esp": 0.6563164794628001
+   },
+   "projected_X_alltoall": {
+    "depth": 60,
+    "depth_2q": 32,
+    "two_qubit": 32,
+    "one_qubit": 104,
+    "measure": 8,
+    "ops": {
+     "rz": 80,
+     "cx": 32,
+     "sx": 24,
+     "measure": 8,
+     "barrier": 1
+    },
+    "active_qubits": 8
+   },
+   "projected_X_torino": {
+    "depth": 194,
+    "depth_2q": 56,
+    "two_qubit": 56,
+    "one_qubit": 258,
+    "measure": 8,
+    "ops": {
+     "sx": 130,
+     "rz": 125,
+     "cz": 56,
+     "measure": 8,
+     "x": 3,
+     "barrier": 1
+    },
+    "active_qubits": 12,
+    "esp": 0.6544341126320481
+   },
+   "projected_Y_alltoall": {
+    "depth": 60,
+    "depth_2q": 32,
+    "two_qubit": 32,
+    "one_qubit": 98,
+    "measure": 8,
+    "ops": {
+     "rz": 73,
+     "cx": 32,
+     "sx": 24,
+     "measure": 8,
+     "x": 1,
+     "barrier": 1
+    },
+    "active_qubits": 8
+   },
+   "projected_Y_torino": {
+    "depth": 194,
+    "depth_2q": 56,
+    "two_qubit": 56,
+    "one_qubit": 256,
+    "measure": 8,
+    "ops": {
+     "sx": 131,
+     "rz": 123,
+     "cz": 56,
+     "measure": 8,
+     "x": 2,
+     "barrier": 1
+    },
+    "active_qubits": 12,
+    "esp": 0.6544341126320481
+   },
+   "fidelity_alltoall": {
+    "depth": 111,
+    "depth_2q": 62,
+    "two_qubit": 62,
+    "one_qubit": 160,
+    "measure": 8,
+    "ops": {
+     "rz": 128,
+     "cx": 62,
+     "sx": 32,
+     "measure": 8,
+     "barrier": 1
+    },
+    "active_qubits": 8
+   },
+   "fidelity_torino": {
+    "depth": 384,
+    "depth_2q": 110,
+    "two_qubit": 110,
+    "one_qubit": 474,
+    "measure": 8,
+    "ops": {
+     "sx": 243,
+     "rz": 228,
+     "cz": 110,
+     "measure": 8,
+     "x": 3,
+     "barrier": 1
+    },
+    "active_qubits": 12,
+    "esp": 0.5104244703992893
+   }
+  },
+  "10": {
+   "logical_feature_map": {
+    "qubits": 10,
+    "depth": 64,
+    "cx": 40,
+    "rz": 40,
+    "h": 20
+   },
+   "projected_Z_alltoall": {
+    "depth": 69,
+    "depth_2q": 40,
+    "two_qubit": 40,
+    "one_qubit": 100,
+    "measure": 10,
+    "ops": {
+     "rz": 80,
+     "cx": 40,
+     "sx": 20,
+     "measure": 10,
+     "barrier": 1
+    },
+    "active_qubits": 10
+   },
+   "projected_Z_torino": {
+    "depth": 208,
+    "depth_2q": 52,
+    "two_qubit": 52,
+    "one_qubit": 269,
+    "measure": 10,
+    "ops": {
+     "rz": 149,
+     "sx": 120,
+     "cz": 52,
+     "measure": 10,
+     "barrier": 1
+    },
+    "active_qubits": 12,
+    "esp": 0.6374635089198045
+   },
+   "projected_X_alltoall": {
+    "depth": 72,
+    "depth_2q": 40,
+    "two_qubit": 40,
+    "one_qubit": 130,
+    "measure": 10,
+    "ops": {
+     "rz": 100,
+     "cx": 40,
+     "sx": 30,
+     "measure": 10,
+     "barrier": 1
+    },
+    "active_qubits": 10
+   },
+   "projected_X_torino": {
+    "depth": 207,
+    "depth_2q": 52,
+    "two_qubit": 52,
+    "one_qubit": 288,
+    "measure": 10,
+    "ops": {
+     "rz": 158,
+     "sx": 128,
+     "cz": 52,
+     "measure": 10,
+     "x": 2,
+     "barrier": 1
+    },
+    "active_qubits": 12,
+    "esp": 0.6357960353242947
+   },
+   "projected_Y_alltoall": {
+    "depth": 72,
+    "depth_2q": 40,
+    "two_qubit": 40,
+    "one_qubit": 122,
+    "measure": 10,
+    "ops": {
+     "rz": 91,
+     "cx": 40,
+     "sx": 30,
+     "measure": 10,
+     "x": 1,
+     "barrier": 1
+    },
+    "active_qubits": 10
+   },
+   "projected_Y_torino": {
+    "depth": 207,
+    "depth_2q": 52,
+    "two_qubit": 52,
+    "one_qubit": 287,
+    "measure": 10,
+    "ops": {
+     "rz": 157,
+     "sx": 129,
+     "cz": 52,
+     "measure": 10,
+     "x": 1,
+     "barrier": 1
+    },
+    "active_qubits": 12,
+    "esp": 0.6356451762114479
+   },
+   "fidelity_alltoall": {
+    "depth": 135,
+    "depth_2q": 78,
+    "two_qubit": 78,
+    "one_qubit": 200,
+    "measure": 10,
+    "ops": {
+     "rz": 160,
+     "cx": 78,
+     "sx": 40,
+     "measure": 10,
+     "barrier": 1
+    },
+    "active_qubits": 10
+   },
+   "fidelity_torino": {
+    "depth": 408,
+    "depth_2q": 102,
+    "two_qubit": 102,
+    "one_qubit": 524,
+    "measure": 10,
+    "ops": {
+     "rz": 286,
+     "sx": 235,
+     "cz": 102,
+     "measure": 10,
+     "x": 3,
+     "barrier": 1
+    },
+    "active_qubits": 12,
+    "esp": 0.4965540140281808
+   }
+  },
+  "12": {
+   "logical_feature_map": {
+    "qubits": 12,
+    "depth": 76,
+    "cx": 48,
+    "rz": 48,
+    "h": 24
+   },
+   "projected_Z_alltoall": {
+    "depth": 81,
+    "depth_2q": 48,
+    "two_qubit": 48,
+    "one_qubit": 120,
+    "measure": 12,
+    "ops": {
+     "rz": 96,
+     "cx": 48,
+     "sx": 24,
+     "measure": 12,
+     "barrier": 1
+    },
+    "active_qubits": 12
+   },
+   "projected_Z_torino": {
+    "depth": 222,
+    "depth_2q": 48,
+    "two_qubit": 48,
+    "one_qubit": 296,
+    "measure": 12,
+    "ops": {
+     "rz": 178,
+     "sx": 118,
+     "cz": 48,
+     "measure": 12,
+     "barrier": 1
+    },
+    "active_qubits": 12,
+    "esp": 0.5685642907069679
+   },
+   "projected_X_alltoall": {
+    "depth": 84,
+    "depth_2q": 48,
+    "two_qubit": 48,
+    "one_qubit": 156,
+    "measure": 12,
+    "ops": {
+     "rz": 120,
+     "cx": 48,
+     "sx": 36,
+     "measure": 12,
+     "barrier": 1
+    },
+    "active_qubits": 12
+   },
+   "projected_X_torino": {
+    "depth": 222,
+    "depth_2q": 48,
+    "two_qubit": 48,
+    "one_qubit": 316,
+    "measure": 12,
+    "ops": {
+     "rz": 188,
+     "sx": 128,
+     "cz": 48,
+     "measure": 12,
+     "barrier": 1
+    },
+    "active_qubits": 12,
+    "esp": 0.5674274552383599
+   },
+   "projected_Y_alltoall": {
+    "depth": 84,
+    "depth_2q": 48,
+    "two_qubit": 48,
+    "one_qubit": 146,
+    "measure": 12,
+    "ops": {
+     "rz": 109,
+     "cx": 48,
+     "sx": 36,
+     "measure": 12,
+     "x": 1,
+     "barrier": 1
+    },
+    "active_qubits": 12
+   },
+   "projected_Y_torino": {
+    "depth": 222,
+    "depth_2q": 48,
+    "two_qubit": 48,
+    "one_qubit": 318,
+    "measure": 12,
+    "ops": {
+     "rz": 189,
+     "sx": 129,
+     "cz": 48,
+     "measure": 12,
+     "barrier": 1
+    },
+    "active_qubits": 12,
+    "esp": 0.5669148351913398
+   },
+   "fidelity_alltoall": {
+    "depth": 159,
+    "depth_2q": 94,
+    "two_qubit": 94,
+    "one_qubit": 240,
+    "measure": 12,
+    "ops": {
+     "rz": 192,
+     "cx": 94,
+     "sx": 48,
+     "measure": 12,
+     "barrier": 1
+    },
+    "active_qubits": 12
+   },
+   "fidelity_torino": {
+    "depth": 432,
+    "depth_2q": 94,
+    "two_qubit": 94,
+    "one_qubit": 572,
+    "measure": 12,
+    "ops": {
+     "rz": 340,
+     "sx": 232,
+     "cz": 94,
+     "measure": 12,
+     "barrier": 1
+    },
+    "active_qubits": 12,
+    "esp": 0.45692561260335085
+   }
+  }
+ }
+}
