@@ -1,0 +1,13 @@
+\begin{tabular}{lcccccc}
+\toprule
+Sample set & \makecell{NSL-KDD\\median 5-NN dist.} & \makecell{NSL-KDD\\in normal range (\%)} & \makecell{UNSW-NB15\\median 5-NN dist.} & \makecell{UNSW-NB15\\in normal range (\%)} & \makecell{Edge-IIoTset\\median 5-NN dist.} & \makecell{Edge-IIoTset\\in normal range (\%)} \\
+\midrule
+Validation normal & 0.094 & -- & 0.210 & -- & 0.004 & -- \\
+Column permutation (QCAD) & 1.173 & 99.1 & 1.565 & 98.6 & 0.299 & 99.2 \\
+Partial permutation (half of features) & 0.992 & 99.1 & 1.381 & 98.7 & 0.238 & 99.3 \\
+Uniform in bounding box & 3.332 & 94.1 & 2.886 & 74.9 & 2.749 & 58.8 \\
+Gaussian perturbation ($\sigma$ = 1) & 2.300 & 36.4 & 2.289 & 25.7 & 2.475 & 8.5 \\
+Gaussian perturbation ($\sigma$ = 0.3) & 0.750 & 67.0 & 0.779 & 77.0 & 0.747 & 22.7 \\
+Real attacks (test) & 2.282 & -- & 0.869 & -- & 1.069 & -- \\
+\botrule
+\end{tabular}

@@ -1,0 +1,21 @@
+\begin{tabular}{lccccccc}
+\toprule
+Category & \makecell{QCAD\\AUROC} & \makecell{QCAD\\DR} & \makecell{DR, PQK\\default} & \makecell{DR, QCAD\\$\gamma\ge0.5$} & \makecell{DR, RBF,\\all feat.} & \makecell{Sup.\\AUC} & \makecell{NN\\overlap (\%)} \\
+\midrule
+\multicolumn{8}{l}{\textit{NSL-KDD}} \\
+\quad DoS & 0.984 & 0.943 & 0.343 & 0.923 & 0.376 & 0.999 & 6.1 \\
+\quad Probe & 0.981 & 0.905 & 0.329 & 0.896 & 0.389 & 0.999 & 3.3 \\
+\quad R2L & 0.928 & 0.385 & 0.239 & 0.419 & 0.218 & 0.995 & 45.0 \\
+\quad U2R & 0.977 & 0.836 & 0.275 & 0.927 & 0.373 & 0.974 & 5.9 \\
+\midrule
+\multicolumn{8}{l}{\textit{UNSW-NB15}} \\
+\quad Analysis & 0.913 & 0.522 & 0.088 & 0.428 & 0.877 & 0.979 & 10.6 \\
+\quad Backdoor & 0.929 & 0.673 & 0.154 & 0.502 & 0.912 & 0.967 & 8.8 \\
+\quad DoS & 0.907 & 0.533 & 0.144 & 0.472 & 0.780 & 0.983 & 21.3 \\
+\quad Exploits & 0.921 & 0.685 & 0.221 & 0.615 & 0.726 & 0.986 & 26.7 \\
+\quad Fuzzers & 0.724 & 0.252 & 0.156 & 0.236 & 0.330 & 0.932 & 67.1 \\
+\quad Generic & 0.967 & 0.945 & 0.105 & 0.939 & 0.985 & 0.997 & 1.5 \\
+\quad Reconnaissance & 0.785 & 0.282 & 0.246 & 0.232 & 0.223 & 0.982 & 77.9 \\
+\quad Shellcode & 0.767 & 0.226 & 0.267 & 0.205 & 0.068 & 0.926 & 93.6 \\
+\botrule
+\end{tabular}

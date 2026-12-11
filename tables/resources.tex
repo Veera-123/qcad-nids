@@ -1,0 +1,15 @@
+\begin{tabular}{lcccccc}
+\toprule
+Circuit & Qubits & Depth & \makecell{Two-qubit\\gates} & \makecell{One-qubit\\gates} & Measurements & ESP \\
+\midrule
+Feature map $U(\x;\gamma)$ & 8 & 52 & 32 & 48 & -- & -- \\
+\midrule
+PQK $X$ setting, all-to-all & 8 & 60 & 32 & 104 & 8 & -- \\
+PQK $X$ setting, Torino & 12 & 194 & 56 & 258 & 8 & 0.654 \\
+PQK $Y$ setting, Torino & 12 & 194 & 56 & 256 & 8 & 0.654 \\
+PQK $Z$ setting, Torino & 12 & 195 & 56 & 243 & 8 & 0.656 \\
+\midrule
+FQK circuit, all-to-all & 8 & 111 & 62 & 160 & 8 & -- \\
+FQK circuit, Torino & 12 & 384 & 110 & 474 & 8 & 0.510 \\
+\botrule
+\end{tabular}

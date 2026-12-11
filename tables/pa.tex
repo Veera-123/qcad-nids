@@ -1,0 +1,26 @@
+\begin{tabular}{lccc}
+\toprule
+Pseudo-anomaly strategy & QCAD AUROC & Spearman $\rho$ & RBF + PA AUROC \\
+\midrule
+\multicolumn{4}{l}{\textit{NSL-KDD}} \\
+\quad Column permutation (QCAD) & 0.971$\pm$0.004 & 0.918 & 0.971 \\
+\quad Partial permutation (half of features) & 0.968$\pm$0.004 & 0.900 & 0.968 \\
+\quad Uniform in bounding box & 0.963$\pm$0.019 & 0.863 & 0.949 \\
+\quad Gaussian perturbation ($\sigma$ = 1) & 0.959$\pm$0.024 & 0.930 & 0.964 \\
+\quad Gaussian perturbation ($\sigma$ = 0.3) & 0.961$\pm$0.006 & 0.946 & 0.962 \\
+\midrule
+\multicolumn{4}{l}{\textit{UNSW-NB15}} \\
+\quad Column permutation (QCAD) & 0.901$\pm$0.009 & 0.930 & 0.901 \\
+\quad Partial permutation (half of features) & 0.900$\pm$0.009 & 0.931 & 0.901 \\
+\quad Uniform in bounding box & 0.883$\pm$0.022 & 0.876 & 0.883 \\
+\quad Gaussian perturbation ($\sigma$ = 1) & 0.887$\pm$0.018 & 0.902 & 0.887 \\
+\quad Gaussian perturbation ($\sigma$ = 0.3) & 0.897$\pm$0.009 & 0.954 & 0.899 \\
+\midrule
+\multicolumn{4}{l}{\textit{Edge-IIoTset}} \\
+\quad Column permutation (QCAD) & 0.996$\pm$0.001 & 0.726 & 0.997 \\
+\quad Partial permutation (half of features) & 0.997$\pm$0.001 & 0.613 & 0.997 \\
+\quad Uniform in bounding box & 0.997$\pm$0.001 & 0.835 & 0.997 \\
+\quad Gaussian perturbation ($\sigma$ = 1) & 0.997$\pm$0.001 & 0.841 & 0.997 \\
+\quad Gaussian perturbation ($\sigma$ = 0.3) & 0.996$\pm$0.002 & 0.913 & 0.997 \\
+\botrule
+\end{tabular}
